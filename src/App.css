@@ -1,0 +1,115 @@
+.stage-mobile {
+  min-height: 100vh;
+  padding: 24px 12px 48px;
+  background: radial-gradient(circle at top, #1e293b 0%, #090f1d 100%);
+}
+
+.site-viewport {
+  width: 100%;
+  background-color: #fbf9f5;
+  transition: max-width 0.35s ease, margin 0.35s ease, border-radius 0.35s ease;
+}
+
+.site-viewport.mode-desktop {
+  min-width: 1200px;
+}
+
+.site-viewport.mode-mobile {
+  max-width: 396px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 32px;
+  box-shadow: 0 25px 70px rgb(0 0 0 / 55%), 0 0 0 8px #1e293b, 0 0 0 10px rgb(197 155 95 / 35%);
+}
+
+.mode-desktop .dt-nav {
+  display: flex !important;
+}
+
+.mode-desktop .dt-mobile-only {
+  display: none !important;
+}
+
+.mode-mobile .dt-nav {
+  display: none !important;
+}
+
+.mode-mobile .dt-mobile-only {
+  display: inline-flex !important;
+}
+
+.mode-mobile .dt-hide-mobile {
+  display: none !important;
+}
+
+.mode-desktop .dt-grid-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+}
+
+.mode-desktop .dt-grid-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+}
+
+.mode-desktop .dt-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+.mode-desktop .dt-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.mode-desktop .dt-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.mode-mobile .dt-grid-6,
+.mode-mobile .dt-grid-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.mode-mobile .dt-grid-5,
+.mode-mobile .dt-grid-3,
+.mode-mobile .dt-grid-2 {
+  grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+}
+
+.dt-sectors-row {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.mode-mobile .dt-sectors-row {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mode-mobile .dt-flex-row,
+.mode-mobile .dt-flex-row-center {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
+.mode-mobile .dt-contact-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.mode-mobile .dt-col-7,
+.mode-mobile .dt-col-5 {
+  grid-column: span 1 / span 1 !important;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3dfb8 0%, #c59b5f 52%, #f6e6c6 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 1023px) {
+  .dt-sectors-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .dt-sectors-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
