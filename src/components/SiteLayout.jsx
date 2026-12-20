@@ -7,7 +7,7 @@ const navigation = [
   ['products', 'Products'],
   ['fragrance-spa', 'Fragrance & Spa'],
   ['automotive', 'Automotive'],
-  ['contract', 'Contract Mfg'],
+  // ['contract', 'Contract Mfg'],
   ['contact', 'Contact'],
 ]
 

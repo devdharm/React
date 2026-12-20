@@ -93,7 +93,7 @@ function HomePage({ onNavigate, onQuickQuote }) {
             <p className="mb-8 max-w-xl text-base font-light leading-relaxed text-slate-200 sm:text-lg">Manufacturer & supplier of high-performance <strong className="font-medium text-white">Unique</strong> housekeeping, fragrance, personal care, spa, and automotive care formulations—engineered for hospitality, healthcare, commercial, and detailing excellence.</p>
             <div className="flex flex-wrap gap-3.5">
               <button className={buttonGold} onClick={() => onNavigate('products')} type="button">Explore Unique Products <Icon name="arrow" /></button>
-              <button className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3.5 text-sm font-medium text-white transition-all hover:border-gold-400 hover:text-gold-300" onClick={() => onNavigate('contract')} type="button">Contract Manufacturing</button>
+              {/* <button className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3.5 text-sm font-medium text-white transition-all hover:border-gold-400 hover:text-gold-300" onClick={() => onNavigate('contract')} type="button">Contract Manufacturing</button> */}
             </div>
             <div className="mt-12 grid max-w-lg grid-cols-3 gap-6 border-t border-white/15 pt-8">
               {[['60+', 'Signature Fragrances'], ['21+', 'Unique Formulations'], ['5', 'Core B2B Sectors']].map(([value, label]) => <div key={label}><div className="font-serif-display text-3xl font-semibold text-gold-300">{value}</div><div className="mt-0.5 text-xs text-slate-300">{label}</div></div>)}
