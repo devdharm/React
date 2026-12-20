@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { SiteLayout, paths, routeFromPath } from './components/SiteLayout.jsx'
 import Icon from './components/Icon.jsx'
+import { getProductImage } from './data.js'
 import {
   AboutPage,
   AutomotivePage,
-  BottleIllustration,
   ContactPage,
   ContractPage,
   FragrancePage,
@@ -40,7 +40,7 @@ function ProductModal({ product, onClose, onAdd }) {
           <button aria-label="Close product details" className="rounded-full p-2 text-navy-900 hover:bg-slate-100" onClick={onClose} type="button"><Icon name="close" /></button>
         </div>
         <div className="grid items-start gap-8 p-6 sm:p-8 md:grid-cols-12">
-          <div className="rounded-2xl border border-navy-900/10 p-6 md:col-span-5" style={{ backgroundColor: `${product.color}15` }}><BottleIllustration product={product} /><div className="mt-3 text-center text-xs font-semibold text-navy-900">{product.badge}</div></div>
+          <div className="rounded-2xl border border-navy-900/10 p-6 md:col-span-5" style={{ backgroundColor: `${product.color}15` }}><img alt={product.name} className="mx-auto h-64 w-full object-contain" src={getProductImage(product)} /><div className="mt-3 text-center text-xs font-semibold text-navy-900">{product.badge}</div></div>
           <div className="md:col-span-7">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700"><Icon name="check" /> ISO 9001:2015 Certified Formulation</span>
             <h2 className="mt-3 font-serif-display text-2xl font-semibold text-navy-900 sm:text-3xl" id="product-modal-title">{product.name}</h2>
